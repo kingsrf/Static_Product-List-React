@@ -1,0 +1,26 @@
+
+.product-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 16px;
+  justify-content: center;
+}
+
+.product-card {
+  background: #f7f7f7;
+  border: 1px solid #ddd;
+  padding: 16px;
+  width: 250px;
+  border-radius: 8px;
+}
+
+.product-card h2 {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+.price {
+  font-weight: bold;
+  color: green;
+}
